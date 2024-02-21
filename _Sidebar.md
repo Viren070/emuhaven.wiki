@@ -1,5 +1,6 @@
 # [Home](https://github.com/Viren070/Emulator-Manager/wiki)
 
+- [FAQ](#faq)
 - [Emulators](https://github.com/Viren070/Emulator-Manager/wiki/Emulators)
     - [Dolphin](https://github.com/Viren070/Emulator-Manager/wiki/Dolphin)
     - [Yuzu](https://github.com/Viren070/Emulator-Manager/wiki/Yuzu)
