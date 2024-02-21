@@ -1,52 +1,8 @@
 # Emulator Manager Wiki
-## Overview
-Emulator Manager is a Python application that provides a graphical user interface (GUI) for managing various game emulators.
 
-## Table of Contents
-1. [Getting Started]()
-2. [Emulators]()
-3. [Settings]()
-4. [CLI Usage]()
+Welcome to the Emulator Manager Wiki. You can find the full coverage of all the features that Emulator Manager has to offer. If you want to know how to install the app, refer to the [README](https://github.com/Viren070/Emulator-Manager?tab=readme-ov-file)
 
-## Getting Started
-
-To get started with Emulator Manager, you need to install the required Python packages. You can find the list of required packages in the [requirements.txt]() file. To install the packages, run the following command:
-```
-pip install -r requirements.txt
-```
-
-After installing the required packages, you can start the application by running the main.py script:
-
-```
-python src/main.py
-```
-
-## Emulator
-
-Emulator Manager supports several game emulators:
-
-* Dolphin
-* Ryujinx
-* Xenia
-* Yuzu
-
-For more information on each emulator and the capabilities of Emulator Manager for each app, see the respective page for each emulator
-
-## Settings
-
-Each emulator has its own settings, which you can configure through the GUI
-You can configure the appearance and behavior of Emulator Manager through the application settings.
-
-## CLI Usage
-
-Emulator Manager supports basic CLI. It currently only has the --launch argument. 
-
-Usage:
-```
-"Emulator Manager.exe" --launch [dolphin/yuzu/ryujinx] -update
-```
-As of 21/02 it does not support launching xenia. The -update flag is optional 
-
+Use the sidebar on the right to navigate through the wiki.
 
 
 -------------------------------------------------------------------------------------------
