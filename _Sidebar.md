@@ -1,3 +1,13 @@
-# Pages
+# [Home](https://github.com/Viren070/Emulator-Manager/wiki)
 
-[test]()
+- [Emulators]()
+    - [Dolphin]()
+    - [Yuzu]()
+    - [Ryujinx]()
+    - [Xenia]()
+- [Settings]()
+    - [Dolphin]()
+    - [Yuzu]()
+    - [Ryujinx]()
+    - [Xenia]()
+- [CLI Usage]()
