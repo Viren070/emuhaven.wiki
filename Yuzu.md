@@ -1,7 +1,7 @@
 ***
 - [Play](#play)
 - [Manage Data](#manage-data)
-- [Manage ROMs](#manage-roms
+- [Manage ROMs](#manage-roms)
 
 
 ***
